@@ -1,0 +1,29 @@
+FROM python:3.11-slim
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    PIP_NO_CACHE_DIR=1 \
+    APP_ENV=prod \
+    API_BASE_URL=http://127.0.0.1:8000 \
+    REQUEST_TIMEOUT_SECONDS=10
+
+WORKDIR /app
+
+RUN addgroup --system app && adduser --system --ingroup app app
+
+COPY backend/requirements.txt ./backend/requirements.txt
+
+RUN pip install --upgrade pip && \
+    pip install -r backend/requirements.txt
+
+COPY backend ./backend
+COPY frontend ./frontend
+
+RUN chown -R app:app /app
+
+USER app
+
+HEALTHCHECK --interval=30s --timeout=5s --start-period=20s --retries=3 \
+  CMD python -c "from urllib.request import urlopen; urlopen('http://127.0.0.1:8000/health', timeout=3).read()"
+
+CMD ["python", "-m", "uvicorn", "backend.main:app", "--host", "0.0.0.0", "--port", "8000"]

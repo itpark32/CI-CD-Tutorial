@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IT-Парк | Подпишись :)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="topbar">
+      <a class="brand" href="/">IT-Парк</a>
+      <nav class="topbar__nav">
+        <a href="#program">Программа</a>
+        <a href="#features">Преимущества</a>
+        <a href="#signup">Записаться</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero__content">
+        <span class="eyebrow">Практический курс для старта в web-разработке</span>
+        <h1>Разработка сайтов и веб-приложений</h1>
+        <p class="hero__text">
+          Освойте HTML, CSS, JavaScript и основы backend-разработки на понятных учебных проектах. Подойдет тем, кто хочет войти в профессию и собрать первое портфолио.
+        </p>
+
+        <div class="hero__meta">
+          <div class="meta-card">
+            <span class="meta-card__label">Формат</span>
+            <strong>Онлайн + практика</strong>
+          </div>
+          <div class="meta-card">
+            <span class="meta-card__label">Длительность</span>
+            <strong>4 месяца</strong>
+          </div>
+          <div class="meta-card">
+            <span class="meta-card__label">Старт</span>
+            <strong>Ближайший поток</strong>
+          </div>
+        </div>
+
+        <ul class="hero__highlights">
+          <li>Соберете адаптивный лендинг и мини веб-приложение</li>
+          <li>Поймете, как frontend работает вместе с backend и API</li>
+          <li>Научитесь публиковать проект и готовить его к CI/CD</li>
+        </ul>
+      </div>
+
+      <aside class="hero__form-card">
+        <div class="hero__form-head">
+          <span class="hero__form-badge">Набор открыт</span>
+          <h2>Оставьте заявку</h2>
+          <p>Мы расскажем о программе, формате обучения и поможем выбрать подходящий поток.</p>
+        </div>
+
+        <form class="form" id="lead-form">
+          <label class="form__field">
+            <span>Имя</span>
+            <input type="text" name="name" placeholder="Например, Алина" required>
+          </label>
+
+          <label class="form__field">
+            <span>Телефон или Telegram</span>
+            <input type="text" name="contact" placeholder="+7 999 123-45-67 или @username" required>
+          </label>
+
+          <label class="form__field">
+            <span>Комментарий</span>
+            <textarea name="comment" rows="4" placeholder="Хочу узнать подробнее про программу и старт обучения"></textarea>
+          </label>
+
+          <button class="form__submit" type="submit">Записаться на консультацию</button>
+          <p class="form__status" id="form-status" aria-live="polite"></p>
+        </form>
+
+        <div class="hero__env">
+          <span>Demo environment</span>
+          <strong id="app-env">loading...</strong>
+        </div>
+      </aside>
+    </section>
+
+    <section class="facts">
+      <article class="fact">
+        <strong>70%</strong>
+        <span>занятий занимает практика и работа с кодом</span>
+      </article>
+      <article class="fact">
+        <strong>3 проекта</strong>
+        <span>можно показать в портфолио после окончания курса</span>
+      </article>
+      <article class="fact">
+        <strong>1 маршрут</strong>
+        <span>от верстки страницы до полноценного web-приложения</span>
+      </article>
+    </section>
+
+    <section class="section" id="features">
+      <div class="section__head">
+        <span class="eyebrow">Почему этот курс выбирают</span>
+        <h2>Содержание, которое похоже на реальный старт в разработке</h2>
+      </div>
+
+      <div class="cards cards--three">
+        <article class="card">
+          <h3>Актуальная база</h3>
+          <p>Начнете с HTML и CSS, затем перейдете к JavaScript, работе с формами, API и логике веб-приложений.</p>
+        </article>
+
+        <article class="card">
+          <h3>Понятные проекты</h3>
+          <p>Каждый модуль заканчивается небольшим результатом: лендинг, интерактивный интерфейс, клиент-серверный demo.</p>
+        </article>
+
+        <article class="card">
+          <h3>Фокус на практике</h3>
+          <p>Без перегруза теорией. Основная задача курса: чтобы студент уверенно собирал и запускал свой проект.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section--contrast" id="program">
+      <div class="section__head">
+        <span class="eyebrow">Программа курса</span>
+        <h2>От адаптивной верстки до публикации проекта</h2>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline__item">
+          <span class="timeline__step">Модуль 1</span>
+          <h3>HTML, CSS и адаптивные интерфейсы</h3>
+          <p>Семантика, сетки, формы, типографика, работа с макетом и мобильная адаптация.</p>
+        </article>
+
+        <article class="timeline__item">
+          <span class="timeline__step">Модуль 2</span>
+          <h3>JavaScript и интерактивность</h3>
+          <p>Обработка событий, запросы, динамический UI, валидация формы и взаимодействие с API.</p>
+        </article>
+
+        <article class="timeline__item">
+          <span class="timeline__step">Модуль 3</span>
+          <h3>Основы backend и интеграции</h3>
+          <p>Маршруты, JSON, логирование, переменные окружения, Telegram-уведомления и структура сервиса.</p>
+        </article>
+
+        <article class="timeline__item">
+          <span class="timeline__step">Модуль 4</span>
+          <h3>Публикация и CI/CD</h3>
+          <p>Сборка, health-check, секреты, пайплайн проверки и наглядный деплой учебного проекта.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section__head">
+        <span class="eyebrow">Для кого</span>
+        <h2>Кому подойдет обучение</h2>
+      </div>
+
+      <div class="cards cards--three">
+        <article class="card">
+          <h3>Новичкам</h3>
+          <p>Если вы только входите в разработку и хотите понять, как из кода получается рабочий сайт или сервис.</p>
+        </article>
+
+        <article class="card">
+          <h3>Тем, кто учится сам</h3>
+          <p>Если уже пробовали верстать, но не хватает структуры, практики и понятной последовательности тем.</p>
+        </article>
+
+        <article class="card">
+          <h3>Тем, кто хочет собрать портфолио</h3>
+          <p>Если нужен учебный проект, который можно показать на собеседовании или использовать в резюме.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="cta" id="signup">
+      <div class="cta__content">
+        <span class="eyebrow">Готовы начать</span>
+        <h2>Оставьте заявку и получите консультацию по курсу</h2>
+        <p>Покажем программу, расскажем, как проходит обучение, и подскажем, с какого потока лучше стартовать.</p>
+      </div>
+      <a class="cta__button" href="#lead-form">Заполнить форму</a>
+    </section>
+  </main>
+
+  <script src="/app-config.js"></script>
+  <script src="/static/script.js"></script>
+</body>
+</html>
